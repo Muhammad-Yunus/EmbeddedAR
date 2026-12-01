@@ -1,0 +1,6 @@
+{
+  "name": "NucleoAR H753ZI",
+  "description": "Aplikasi Augmented Reality ARCore Kotlin & Inspector 3D Interaktif untuk identifikasi pinout dan komponen STM32 Nucleo-144 H753ZI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
